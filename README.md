@@ -295,7 +295,7 @@ SentinEdge is an enterprise fraud risk intelligence platform designed to identif
 
 ## 👨‍💻 Author
 
-**Arjun Ramprasad**
+**K Vishal Gokul Bhora**
 
 ---
 
